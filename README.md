@@ -33,6 +33,7 @@ Maintained by [@Sachin-Gupta85](https://github.com/Sachin-Gupta85). Contribution
 - 🧰 **WebArena** — realistic web-browsing agent tasks · [site](https://webarena.dev/) · [repo](https://github.com/web-arena-x/webarena)
 - 🧰 **OSWorld** — real computer-use tasks across apps · [site](https://os-world.github.io/) · [repo](https://github.com/xlang-ai/OSWorld)
 - 🧰 **AgentBench** — multi-environment LLM-agent evaluation · [repo](https://github.com/THUDM/AgentBench)
+- 📄 **Bench-DoReMi** — can LLM agents repair faulty ML models when examples, tools, or fault descriptions are missing? · [paper](https://arxiv.org/abs/2612.04093) · [repo](https://github.com/HeartyHaven/Bench-DoReMi)
 - 🏆 **Berkeley Function-Calling Leaderboard (BFCL)** — tool/function-calling accuracy · [leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html)
 
 ## Reasoning, Math & Knowledge
