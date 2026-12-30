@@ -84,6 +84,7 @@ Maintained by [@Sachin-Gupta85](https://github.com/Sachin-Gupta85). Contribution
 - 🧰 **HELM** (Stanford CRFM) — holistic, multi-metric evaluation · [repo](https://github.com/stanford-crfm/helm)
 - 🧰 **promptfoo** — test-driven prompt/LLM evaluation · [repo](https://github.com/promptfoo/promptfoo)
 - 🧰 **DeepEval** — pytest-style LLM unit testing · [repo](https://github.com/confident-ai/deepeval)
+- 🧰 **NeoMundi n8n mission comparison** — rerun a fixed two-pass workflow locally to compare step-level measurements · [repo](https://github.com/neomundi-io/n8n-nodes-neomundi) · [reproducible fixture](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json)
 
 ## My Evaluation Repos
 Runnable, tested implementations of the ideas above:
